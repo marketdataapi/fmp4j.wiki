@@ -79,3 +79,5 @@ gradlew.bat clean build
 ## ✅ Done
 
 If the build is successful, you're ready to start development!
+
+Please set up [IntelliJ Checkstyle Plugin](https://github.com/sorndotdev/fmp4j/wiki/Checkstyle-Plugin-Setup) next.
